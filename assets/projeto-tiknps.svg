@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 416 150" width="416" height="150" role="img">
+  <rect x=".5" y=".5" width="415" height="149" rx="12" fill="#0B1220" stroke="#22314D"/>
+  <rect x="20" y="22" width="4" height="18" rx="2" fill="#4F8CFF"/>
+  <text x="32" y="37" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#FFFFFF">TikNPS</text>
+  <rect x="334" y="21" width="62" height="21" rx="10.5" fill="#3DDC97" fill-opacity=".12" stroke="#3DDC97" stroke-opacity=".4"/>
+  <circle cx="346" cy="31.5" r="3" fill="#3DDC97"/>
+  <text x="354" y="35.5"  font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="600" fill="#3DDC97">no ar</text>
+  <text x="20" y="66" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#9FB0C8">SaaS para lives do TikTok: alertas, metas e jogos no</text><text x="20" y="85" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#9FB0C8">OBS, com contas e planos via Pix.</text>
+    <rect x="20" y="108" width="65" height="22" rx="11" fill="#16233B"/>
+    <text x="52.5" y="123" text-anchor="middle" font-family="ui-monospace,Consolas,'Courier New',monospace" font-size="11" fill="#9DB4D6">Node.js</text>
+    <rect x="91" y="108" width="52" height="22" rx="11" fill="#16233B"/>
+    <text x="117" y="123" text-anchor="middle" font-family="ui-monospace,Consolas,'Courier New',monospace" font-size="11" fill="#9DB4D6">React</text>
+    <rect x="149" y="108" width="78" height="22" rx="11" fill="#16233B"/>
+    <text x="188" y="123" text-anchor="middle" font-family="ui-monospace,Consolas,'Courier New',monospace" font-size="11" fill="#9DB4D6">Socket.IO</text>
+</svg>

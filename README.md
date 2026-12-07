@@ -1,64 +1,46 @@
-<div align="center">
+<p align="center">
+  <a href="https://www.quantiron.com.br"><img src="assets/banner.svg" alt="Nícolas Santos — desenvolvedor full-stack. Bots, automação e ferramentas para streamers." width="100%"></a>
+</p>
 
-[![Olá, eu sou o Nícolas](https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=35&pause=2000&color=0600F7&background=51FF7200&center=true&vCenter=true&width=600&lines=Ol%C3%A1%2C+eu+sou+o+N%C3%ADcolas;NPS)](https://github.com/Nicolaspsantos)
+<p align="center">
+  <a href="https://www.quantiron.com.br"><img src="https://img.shields.io/badge/Portf%C3%B3lio-4F8CFF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfólio"></a>
+  <a href="https://www.linkedin.com/in/nicolaspsantoss/"><img src="https://img.shields.io/badge/LinkedIn-1F2C44?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:nicolaspesantos@gmail.com"><img src="https://img.shields.io/badge/E--mail-1F2C44?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"></a>
+</p>
 
-[![Typing Animation Subtitle](https://readme-typing-svg.demolab.com/?lines=Estudante+de+Ci%C3%AAncias+da+Computa%C3%A7%C3%A3o;Desenvolvedor+de+Software+em+forma%C3%A7%C3%A3o&font=Fira+Code&center=true&width=520&height=45&color=1E3A5F&vCenter=true&size=20)](https://github.com/Nicolaspsantos)
+### Sobre
 
-</div>
+Estudante de Ciência da Computação que gosta de colocar projeto no ar de verdade. Mantenho meus próprios sistemas em produção num VPS, do código ao deploy e ao monitoramento.
 
-### Sobre Mim
+- **Hoje:** estagiário full stack, com React e Node.js no dia a dia
+- **Produto próprio:** TikNPS, SaaS para lives do TikTok com alertas, metas e jogos no OBS
+- **Aberto a:** vagas júnior e estágio remoto
+- **Estudando:** Java e arquitetura de software
 
-> Estudante de Ciência da Computação focado na construção de aplicações eficientes e modernas. Tenho experiência no desenvolvimento de soluções que vão desde a web até aplicativos móveis e sistemas de automação, buscando sempre aliar desempenho a um código limpo.
+### Projetos em destaque
 
-- **Objetivo:** Buscando oportunidades de estágio ou vagas de nível júnior (Desenvolvimento / Suporte Técnico N1).
-- **Foco de Desenvolvimento:** Aplicações full-stack (React + FastAPI), sites responsivos, bots e integração de APIs.
-- **Ecossistema de Streaming:** Desenvolvimento de overlays customizados e ferramentas interativas em tempo real utilizando WebSockets.
-- **Aprendizado Contínuo:** Atualmente aprofundando conhecimentos em Java e explorando novas arquiteturas de software.
+<p>
+  <a href="https://tiknps.com"><img src="assets/projeto-tiknps.svg" alt="TikNPS — SaaS para lives do TikTok" width="49%"></a>
+  <img src="assets/projeto-bot-de-ofertas.svg" alt="Bot de Ofertas — bot de afiliados no Telegram" width="49%">
+  <img src="assets/projeto-bot-nps.svg" alt="Bot NPS — bot de Discord" width="49%">
+  <img src="assets/projeto-roleta-para-lives.svg" alt="Roleta para lives" width="49%">
+  <img src="assets/projeto-timer-subathon.svg" alt="Timer Subathon" width="49%">
+</p>
 
-### Tecnologias & Ferramentas
+*Os repositórios são privados. Posso mostrar o código ou fazer uma demonstração: é só chamar.*
 
-**Linguagens de Programação e Marcação**
+### Stack
 
-[![Linguagens](https://skillicons.dev/icons?i=js,py,java,html,css&perline=6&theme=dark)](https://skillicons.dev)
-
-**Frameworks e Bibliotecas**
-
-[![Frameworks e Bibliotecas](https://skillicons.dev/icons?i=nodejs,fastapi,react&perline=6&theme=dark)](https://skillicons.dev)
-
-**Bancos de Dados**
-
-[![Bancos de Dados](https://skillicons.dev/icons?i=mysql,sqlite&perline=6&theme=dark)](https://skillicons.dev)
-
-**Ferramentas & Plataformas**
-
-[![Ferramentas](https://skillicons.dev/icons?i=git,vscode&perline=6&theme=dark)](https://skillicons.dev)
-[![Cursor](https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white)](https://cursor.sh)
-[![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.com)
-
-### Projetos em Destaque
-
-*Alguns repositórios estão privados — código disponível mediante solicitação.*
-
-- **[Quantiron](https://www.quantiron.com.br)** — Site de portfólio para divulgação de serviços de desenvolvimento e contato. **Stack:** HTML, CSS, JavaScript
-- **PriceTracker** — Aplicação de monitoramento de preços com dashboard em React e backend em FastAPI. **Stack:** React, FastAPI, Python
-- **Hub de Links - Streamer** — Página de alta performance e responsiva desenvolvida para centralizar redes sociais e contatos profissionais. **Stack:** HTML, CSS
-- **Auth System** — Sistema robusto de autenticação e gestão de login, com foco em segurança e arquitetura estruturada. **Stack:** Java
-- **TimerSubathon** — Ferramenta de cronômetro para subathons, integrada a overlays de stream em tempo real. **Stack:** JavaScript
+<p align="center">
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=js,ts,py,java,nodejs,react,docker,sqlite,git&perline=9" alt="JavaScript, TypeScript, Python, Java, Node.js, React, Docker, SQLite, Git"></a>
+</p>
 
 ### Atividade
 
-**🔥 Sequência de Contribuições**
-
 <p align="center">
-  <a href="https://github.com/Nicolaspsantos">
-    <img src="https://streak-stats.demolab.com/?user=Nicolaspsantos&theme=tokyonight&hide_border=true&background=0D1117&v=1" alt="GitHub Streak" />
-  </a>
+  <img src="assets/atividade.svg" alt="Contribuições no último ano" width="100%">
 </p>
 
-### Contato
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-1E3A5F?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nicolaspsantoss/)
-[![Website](https://img.shields.io/badge/Portf%C3%B3lio-1E3A5F?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.quantiron.com.br)
-[![Currículo](https://img.shields.io/badge/Curr%C3%ADculo-1E3A5F?style=for-the-badge)](SUBSTITUA_PELO_LINK_DO_SEU_CV)
-
-*Aberto a oportunidades em desenvolvimento de software e suporte em TI.*
+<p align="center">
+  <a href="https://www.quantiron.com.br"><img src="assets/rodape.svg" alt="Tem um projeto ou uma vaga? Vamos conversar: quantiron.com.br" width="100%"></a>
+</p>
